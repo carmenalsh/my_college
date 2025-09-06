@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="21" height="20.001" viewBox="0 0 21 20.001">
+  <g id="users-filled" transform="translate(-1.745 -2)">
+    <circle id="Ellipse_1243" data-name="Ellipse 1243" cx="2.533" cy="2.533" r="2.533" transform="translate(5.254 6.8)" fill="#81d4fa" stroke="#81d4fa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <circle id="Ellipse_1244" data-name="Ellipse 1244" cx="2.533" cy="2.533" r="2.533" transform="translate(14.171 3)" fill="#81d4fa" stroke="#81d4fa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Path_10798" data-name="Path 10798" d="M20.417,13.086A6.3,6.3,0,0,0,9.7,11.25a8.81,8.81,0,0,1,4.22,4.737,4.275,4.275,0,0,1,.161.589c.146.006.29.025.436.025a11.57,11.57,0,0,0,4.916-1.137,1.894,1.894,0,0,0,.985-2.376Z" transform="translate(2.21 1.6)" fill="#81d4fa"/>
+    <path id="Path_10799" data-name="Path 10799" d="M13.67,16.086a6.306,6.306,0,0,0-11.805,0,1.9,1.9,0,0,0,.985,2.377A11.574,11.574,0,0,0,7.767,19.6a11.569,11.569,0,0,0,4.916-1.137,1.894,1.894,0,0,0,.985-2.376Z" transform="translate(0 2.4)" fill="#81d4fa"/>
+  </g>
+</svg>

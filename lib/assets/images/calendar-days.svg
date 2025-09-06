@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.705" height="16.757" viewBox="0 0 15.705 16.757">
+  <g id="calendar-days" transform="translate(0.75 0.75)">
+    <path id="Path_10769" data-name="Path 10769" d="M2.25,4.854a2.1,2.1,0,0,1,2.1-2.1h10a2.1,2.1,0,0,1,2.1,2.1V6.433H2.25Z" transform="translate(-2.25 -0.646)" fill="rgba(255,255,255,0.3)"/>
+    <path id="Path_10770" data-name="Path 10770" d="M5.75,2.854V.75" transform="translate(-2.067 -0.75)" fill="none" stroke="#acacac" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <path id="Path_10771" data-name="Path 10771" d="M12.25,2.854V.75" transform="translate(-1.728 -0.75)" fill="none" stroke="#acacac" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <path id="Path_10772" data-name="Path 10772" d="M14.351,2.75h-10a2.1,2.1,0,0,0-2.1,2.1V13.8a2.1,2.1,0,0,0,2.1,2.1h10a2.1,2.1,0,0,0,2.1-2.1V4.854A2.1,2.1,0,0,0,14.351,2.75Z" transform="translate(-2.25 -0.646)" fill="none" stroke="#acacac" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <path id="Path_10773" data-name="Path 10773" d="M2.25,6.25H16.455" transform="translate(-2.25 -0.463)" fill="none" stroke="#acacac" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <path id="Path_10774" data-name="Path 10774" d="M9.052,8.25A1.052,1.052,0,1,0,10.1,9.3,1.054,1.054,0,0,0,9.052,8.25Z" transform="translate(-1.95 -0.358)" fill="#acacac"/>
+    <path id="Path_10775" data-name="Path 10775" d="M12.552,10.354A1.052,1.052,0,1,0,11.5,9.3,1.054,1.054,0,0,0,12.552,10.354Z" transform="translate(-1.767 -0.358)" fill="#acacac"/>
+    <path id="Path_10776" data-name="Path 10776" d="M9.052,11.25A1.052,1.052,0,1,0,10.1,12.3,1.054,1.054,0,0,0,9.052,11.25Z" transform="translate(-1.95 -0.202)" fill="#acacac"/>
+    <path id="Path_10777" data-name="Path 10777" d="M5.552,11.25A1.052,1.052,0,1,0,6.6,12.3,1.054,1.054,0,0,0,5.552,11.25Z" transform="translate(-2.132 -0.202)" fill="#acacac"/>
+    <path id="Path_10778" data-name="Path 10778" d="M12.552,11.25A1.052,1.052,0,1,0,13.6,12.3,1.054,1.054,0,0,0,12.552,11.25Z" transform="translate(-1.767 -0.202)" fill="#acacac"/>
+  </g>
+</svg>
